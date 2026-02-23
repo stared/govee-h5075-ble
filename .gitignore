@@ -11,3 +11,6 @@ wheels/
 
 # Local sensor config (contains your device IDs)
 sensors.json
+
+# Downloaded sensor data
+data/
